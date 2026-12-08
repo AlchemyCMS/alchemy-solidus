@@ -55,22 +55,7 @@ require "alchemy/devise/test_support/factories"
 require "alchemy/test_support/shared_ingredient_editor_examples"
 require "alchemy/test_support/shared_link_tab_examples"
 
-Capybara.register_driver :selenium_firefox_headless do |app|
-  Capybara::Selenium::Driver.load_selenium
-  browser_options =
-    ::Selenium::WebDriver::Firefox::Options.new.tap do |opts|
-      opts.add_argument("-headless")
-      opts.add_argument("--width=1280")
-      opts.add_argument("--height=800")
-    end
-  Capybara::Selenium::Driver.new(
-    app,
-    browser: :firefox,
-    options: browser_options
-  )
-end
-
-Capybara.javascript_driver = :selenium_firefox_headless
+Capybara.javascript_driver = :selenium_headless
 Capybara.asset_host = "http://localhost:3000"
 Capybara.server = :puma, {Silent: true}
 
