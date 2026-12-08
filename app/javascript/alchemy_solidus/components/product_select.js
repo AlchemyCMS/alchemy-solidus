@@ -1,3 +1,4 @@
+import { escape_html } from "tom-select/utils"
 import { RemoteSelect } from "alchemy_admin/components/remote_select"
 import ajaxConfig from "alchemy_solidus/components/ajax_config"
 
@@ -70,7 +71,7 @@ export default class ProductSelect extends RemoteSelect {
    */
   _selectedEntry(product) {
     return {
-      primary: product.name,
+      primary: escape_html(product.name),
       media: product.image
     }
   }
