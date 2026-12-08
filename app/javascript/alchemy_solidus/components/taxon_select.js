@@ -1,3 +1,4 @@
+import { escape_html } from "tom-select/utils"
 import { RemoteSelect } from "alchemy_admin/components/remote_select"
 import ajaxConfig from "alchemy_solidus/components/ajax_config"
 
@@ -44,7 +45,7 @@ export default class TaxonSelect extends RemoteSelect {
    */
   _selectedEntry(taxon) {
     return {
-      primary: taxon.text || taxon.pretty_name
+      primary: escape_html(taxon.text || taxon.pretty_name)
     }
   }
 }
