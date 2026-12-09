@@ -8,3 +8,12 @@
       type: Text
       settings:
         linkable: true
+
+- name: shop_teaser
+  ingredients:
+    - role: product
+      type: SpreeProduct
+    - role: variant
+      type: SpreeVariant
+    - role: taxon
+      type: SpreeTaxon
