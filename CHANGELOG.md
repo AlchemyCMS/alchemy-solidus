@@ -1,5 +1,18 @@
 # Changelog
 
+## 8.4.3 (2026-12-09)
+
+<!-- Release notes generated using configuration in .github/release.yml at d0c55e91bde584f3ed166ce38c6be5c6c7f8f509 -->
+
+## What's Changed
+### Security
+* [8.4] fix(selects): escape the names of the selected product, variant and taxon in https://github.com/AlchemyCMS/alchemy-solidus/security/advisories/GHSA-w76j-2999-g4m6
+### Other Changes
+* [8.4-stable] chore(Gemfile): Remove concurrent-ruby pin by @alchemycms-bot[bot] in https://github.com/AlchemyCMS/alchemy-solidus/pull/172
+
+
+**Full Changelog**: https://github.com/AlchemyCMS/alchemy-solidus/compare/v8.4.2...v8.4.3
+
 ## 8.4.2 (2026-11-11)
 
 <!-- Release notes generated using configuration in .github/release.yml at 8.4-stable -->
