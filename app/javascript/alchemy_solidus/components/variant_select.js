@@ -1,3 +1,4 @@
+import { escape_html } from "tom-select/utils"
 import { RemoteSelect } from "alchemy_admin/components/remote_select"
 import ajaxConfig from "alchemy_solidus/components/ajax_config"
 
@@ -69,7 +70,7 @@ export default class VariantSelect extends RemoteSelect {
    */
   _selectedEntry(variant) {
     return {
-      primary: variant.name,
+      primary: escape_html(variant.name),
       secondary: variant.options_text,
       media: variant.image
     }
