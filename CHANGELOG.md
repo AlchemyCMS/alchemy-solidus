@@ -4,6 +4,9 @@
 
 <!-- Release notes generated using configuration in .github/release.yml at 8.4-stable -->
 
+## What's Changed
+### Security
+* fix(selects): escape the names of the selected product, variant and taxon by @tvdeyen in https://github.com/AlchemyCMS/alchemy-solidus/security/advisories/GHSA-w76j-2999-g4m6
 
 
 **Full Changelog**: https://github.com/AlchemyCMS/alchemy-solidus/compare/v8.4.2...v8.4.3
